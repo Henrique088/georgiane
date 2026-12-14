@@ -36,7 +36,7 @@
 
 	<meta
 		property="og:image"
-		content="https://SEU-PROJETO.vercel.app/images/og/og-georgiane-ribeiro.png"
+		content="https://georgiane.vercel.app/images/og/og-georgiane-ribeiro.png"
 	/>
 	<meta property="og:image:width" content="1200" />
 	<meta property="og:image:height" content="630" />
@@ -44,7 +44,7 @@
 
 	<meta
 		name="twitter:image"
-		content="https://SEU-PROJETO.vercel.app/images/og/og-georgiane-ribeiro.png"
+		content="https://georgiane.vercel.app/images/og/og-georgiane-ribeiro.png"
 	/>
 </svelte:head>
 
