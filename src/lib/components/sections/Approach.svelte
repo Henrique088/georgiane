@@ -1,5 +1,6 @@
-
 <script lang="ts">
+	import { reveal } from '#lib/actions/reveal.ts';
+
 	const practices = [
 		{
 			number: '01',
@@ -34,10 +35,9 @@
 
 <section class="approach section-padding" id="abordagem">
 	<div class="container">
-
 		<!-- Cabeçalho -->
 		<div class="approach-header">
-			<div class="approach-intro">
+			<div class="approach-intro" use:reveal>
 				<span class="section-label">MINHA ABORDAGEM</span>
 
 				<h2>
@@ -46,17 +46,16 @@
 				</h2>
 			</div>
 
-			<p class="approach-description">
-				Cada pessoa possui uma história, experiências e necessidades
-				próprias. Por isso, o processo de atendimento começa com
-				uma escuta atenta e uma avaliação individual.
+			<p class="approach-description" use:reveal>
+				Cada pessoa possui uma história, experiências e necessidades próprias. Por isso, o processo
+				de atendimento começa com uma escuta atenta e uma avaliação individual.
 			</p>
 		</div>
 
 		<!-- Práticas -->
 		<div class="practices-grid">
-			{#each practices as practice}
-				<article class="practice-card">
+			{#each practices as practice, i}
+				<article class="practice-card" use:reveal={{ delay: i * 180 }}>
 					<div class="card-top">
 						<span class="practice-number">{practice.number}</span>
 						<span class="practice-icon">{practice.icon}</span>
@@ -83,7 +82,7 @@
 				<span class="process-butterfly">✧</span>
 			</div>
 
-			<div class="process-content">
+			<div class="process-content" use:reveal>
 				<span class="process-label">O CUIDADO EM SUA SINGULARIDADE</span>
 
 				<h3>
@@ -92,14 +91,13 @@
 				</h3>
 
 				<p>
-					Após uma avaliação de cada caso e uma escuta atenta,
-					as práticas são selecionadas de acordo com as
-					necessidades individuais. Cada processo é conduzido
-					com respeito à história e ao momento de cada pessoa.
+					Após uma avaliação de cada caso e uma escuta atenta, as práticas são selecionadas de
+					acordo com as necessidades individuais. Cada processo é conduzido com respeito à história
+					e ao momento de cada pessoa.
 				</p>
 			</div>
 
-			<div class="process-highlight">
+			<div class="process-highlight" use:reveal>
 				<span class="highlight-number">01</span>
 				<span class="highlight-text">
 					Escuta atenta.
@@ -110,7 +108,6 @@
 				</span>
 			</div>
 		</div>
-
 	</div>
 </section>
 
@@ -197,7 +194,7 @@
 		display: grid;
 		place-items: center;
 		border-radius: 50%;
-		background: #EDF0E9;
+		background: #edf0e9;
 		color: var(--color-primary-dark);
 		font-family: var(--font-heading);
 		font-size: 25px;
@@ -253,7 +250,7 @@
 		gap: 50px;
 		margin-top: 70px;
 		padding: 55px 65px;
-		background: #EAEDE5;
+		background: #eaede5;
 		overflow: hidden;
 	}
 

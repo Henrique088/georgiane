@@ -1,10 +1,11 @@
 <script lang="ts">
 	import Butterfly from '#lib/components/ui/Butterfly.svelte';
+	import { reveal } from '#lib/actions/reveal.ts';
 </script>
 
 <section class="hero" id="inicio">
-	<div class="hero-container container">
-		<div class="hero-content">
+	<div class="hero-container container" use:reveal>
+		<div class="hero-content" use:reveal={{ threshold: 0 }}>
 			<span class="eyebrow">
 				<span class="eyebrow-line"></span>
 				UM ESPAÇO DE ACOLHIMENTO E TRANSFORMAÇÃO
@@ -38,7 +39,7 @@
 			</div>
 		</div>
 
-		<div class="hero-visual">
+		<div class="hero-visual" use:reveal={{ threshold:0, delay: 200 }}>
 			<div class="visual-background"></div>
 
 			<div class="visual-image">

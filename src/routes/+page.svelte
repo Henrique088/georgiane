@@ -6,6 +6,7 @@
 	import Services from '#lib/components/sections/Services.svelte';
 	import Contact from '#lib/components/sections/Contact.svelte';
 	import Footer from '#lib/components/layout/Footer.svelte';
+    import FAQ from '#lib/components/sections/FAQ.svelte';
 </script>
 
 
@@ -72,6 +73,7 @@
 	<About />
 	<Approach />
 	<Services />
+    <FAQ />
 	<Contact />
 	<Footer />
 </main>

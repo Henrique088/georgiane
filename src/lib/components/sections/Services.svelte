@@ -1,5 +1,7 @@
 <script lang="ts">
 	import Butterfly from '#lib/components/ui/Butterfly.svelte';
+	import { reveal } from '#lib/actions/reveal.ts';
+
 
 	const modalities = [
 		{
@@ -42,7 +44,7 @@
 <section class="services section-padding" id="atendimentos">
 	<div class="container">
 		<!-- Cabeçalho -->
-		<div class="services-header">
+		<div class="services-header" use:reveal>
 			<span class="section-label">ATENDIMENTOS</span>
 
 			<h2>
@@ -58,8 +60,8 @@
 
 		<!-- Modalidades -->
 		<div class="modalities-grid">
-			{#each modalities as modality}
-				<article class="modality-card">
+			{#each modalities as modality, i}
+				<article class="modality-card" use:reveal={{ delay: i * 180 }}>
 					<div class="modality-top">
 						<span class="modality-number">{modality.number}</span>
 
@@ -126,7 +128,7 @@
 
 		<!-- Informações sobre os atendimentos -->
 		<div class="session-info">
-			<div class="session-heading">
+			<div class="session-heading" use:reveal>
 				<span class="section-label">INFORMAÇÕES IMPORTANTES</span>
 				<h3>Um encontro dedicado a você.</h3>
 				<p>
@@ -135,7 +137,7 @@
 			</div>
 
 			<div class="session-details">
-				<div class="session-detail">
+				<div class="session-detail" use:reveal={{ delay: 120 }}>
 					<div class="session-icon">
 						<icon name="clock" size="xl" > </icon>
 					</div>
@@ -157,7 +159,7 @@
 					</div>
 				</div>
 
-				<div class="session-detail location-detail">
+				<div class="session-detail location-detail" use:reveal={{ delay: 240 }}>
 					<div class="session-icon">
 						<icon name="map-pin" size="xl" > </icon>
 
@@ -169,7 +171,7 @@
 					</div>
 				</div>
 
-				<div class="session-detail">
+				<div class="session-detail" use:reveal={{ delay: 360 }}>
 					<div class="session-icon">
 						<icon name="video" size="xl"> </icon>
 					</div>
@@ -184,7 +186,7 @@
 
 		<!-- Processo -->
 		<div class="process-section">
-			<div class="process-heading">
+			<div class="process-heading" use:reveal>
 				<span class="section-label">COMO COMEÇA</span>
 
 				<h3>
@@ -199,8 +201,8 @@
 			</div>
 
 			<div class="steps-list">
-				{#each steps as step}
-					<div class="step-item">
+				{#each steps as step, i}
+					<div class="step-item" use:reveal={{ delay: i * 180 }}>
 						<span class="step-number">{step.number}</span>
 
 						<div class="step-content">
@@ -215,7 +217,7 @@
 		</div>
 
 		<!-- Chamada -->
-		<div class="services-cta">
+		<div class="services-cta" use:reveal>
 			<div class="cta-decoration">
 				<Butterfly size={85} />
 			</div>

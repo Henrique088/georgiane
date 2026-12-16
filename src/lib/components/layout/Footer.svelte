@@ -1,5 +1,7 @@
 <script lang="ts">
 	import Brand from '#lib/components/ui/Brand.svelte';
+	import { reveal } from '#lib/actions/reveal.ts';
+
 	const currentYear = new Date().getFullYear();
 
 	const links = [
@@ -11,7 +13,7 @@
 	];
 </script>
 
-<footer class="footer">
+<footer class="footer" use:reveal>
 	<div class="container">
 		<div class="footer-main">
 			<div class="footer-brand">

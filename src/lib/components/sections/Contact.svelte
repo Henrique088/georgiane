@@ -1,12 +1,11 @@
-
 <script lang="ts">
+	import { reveal } from '#lib/actions/reveal.ts';
+
 	// Preencher posteriormente com DDI + DDD + número, somente dígitos.
 	// Exemplo de formato: 5531999999999
 	const whatsappNumber = '31993184670';
 
-	const whatsappUrl = whatsappNumber
-		? `https://wa.me/${whatsappNumber}`
-		: '';
+	const whatsappUrl = whatsappNumber ? `https://wa.me/${whatsappNumber}` : '';
 
 	const mapsUrl =
 		'https://www.google.com/maps/search/?api=1&query=Rua%20Senhor%20dos%20Passos%2C%20278%2C%20Centro%2C%20Sete%20Lagoas%2C%20MG';
@@ -14,7 +13,7 @@
 
 <section class="contact section-padding" id="contato">
 	<div class="container">
-		<div class="contact-heading">
+		<div class="contact-heading" use:reveal>
 			<span class="section-label">VAMOS CONVERSAR</span>
 
 			<h2>
@@ -23,14 +22,13 @@
 			</h2>
 
 			<p>
-				Se você sente que é o momento de olhar para si com mais
-				atenção, estou aqui para acolher sua história e conversar
-				sobre como podemos iniciar esse caminho.
+				Se você sente que é o momento de olhar para si com mais atenção, estou aqui para acolher sua
+				história e conversar sobre como podemos iniciar esse caminho.
 			</p>
 		</div>
 
 		<div class="contact-content">
-			<div class="contact-invitation">
+			<div class="contact-invitation" use:reveal={{ delay: 150 }}>
 				<div class="butterfly-decoration">
 					<span>✧</span>
 				</div>
@@ -38,17 +36,12 @@
 				<h3>Permita-se começar.</h3>
 
 				<p>
-					Entre em contato para esclarecer suas dúvidas e
-					conhecer melhor as possibilidades de atendimento.
+					Entre em contato para esclarecer suas dúvidas e conhecer melhor as possibilidades de
+					atendimento.
 				</p>
 
 				{#if whatsappUrl}
-					<a
-						class="contact-button"
-						href={whatsappUrl}
-						target="_blank"
-						rel="noopener noreferrer"
-					>
+					<a class="contact-button" href={whatsappUrl} target="_blank" rel="noopener noreferrer">
 						<span>Conversar pelo WhatsApp</span>
 						<span class="button-arrow">↗</span>
 					</a>
@@ -62,13 +55,11 @@
 					</span>
 				{/if}
 
-				<span class="contact-note">
-					Um espaço de escuta, respeito e acolhimento.
-				</span>
+				<span class="contact-note"> Um espaço de escuta, respeito e acolhimento. </span>
 			</div>
 
 			<div class="contact-information">
-				<div class="information-item">
+				<div class="information-item" use:reveal={{ delay: 150 }}>
 					<div class="information-icon">
 						<svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
 							<path
@@ -92,14 +83,25 @@
 					</div>
 				</div>
 
-				<div class="information-item">
+				<div class="information-item" use:reveal={{ delay: 300 }}>
 					<div class="information-icon">
 						<svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-							<rect x="3" y="5" width="18" height="14" rx="2"
-								stroke="currentColor" stroke-width="1.5" />
-							<path d="m3 7 9 6 9-6"
-								stroke="currentColor" stroke-width="1.5"
-								stroke-linecap="round" stroke-linejoin="round" />
+							<rect
+								x="3"
+								y="5"
+								width="18"
+								height="14"
+								rx="2"
+								stroke="currentColor"
+								stroke-width="1.5"
+							/>
+							<path
+								d="m3 7 9 6 9-6"
+								stroke="currentColor"
+								stroke-width="1.5"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+							/>
 						</svg>
 					</div>
 
@@ -110,14 +112,17 @@
 					</div>
 				</div>
 
-				<div class="information-item">
+				<div class="information-item" use:reveal={{ delay: 450 }}>
 					<div class="information-icon">
 						<svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-							<circle cx="12" cy="12" r="9"
-								stroke="currentColor" stroke-width="1.5" />
-							<path d="M12 7v5l3 2"
-								stroke="currentColor" stroke-width="1.5"
-								stroke-linecap="round" stroke-linejoin="round" />
+							<circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5" />
+							<path
+								d="M12 7v5l3 2"
+								stroke="currentColor"
+								stroke-width="1.5"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+							/>
 						</svg>
 					</div>
 
@@ -169,7 +174,7 @@
 	.contact-invitation {
 		position: relative;
 		padding: 55px 45px;
-		background: #EEF0E9;
+		background: #eef0e9;
 		border-radius: 4px;
 		overflow: hidden;
 	}
@@ -206,7 +211,9 @@
 		font-size: 13px;
 		font-weight: 600;
 		border-radius: 2px;
-		transition: background var(--transition-fast), transform var(--transition-fast);
+		transition:
+			background var(--transition-fast),
+			transform var(--transition-fast);
 	}
 
 	a.contact-button:hover {
@@ -248,7 +255,7 @@
 		width: 48px;
 		height: 48px;
 		place-items: center;
-		background: #EEF0E9;
+		background: #eef0e9;
 		border-radius: 50%;
 		color: var(--color-primary-dark);
 	}

@@ -1,12 +1,13 @@
 <script lang="ts">
 	import Butterfly from '#lib/components/ui/Butterfly.svelte';
+	import { reveal } from '#lib/actions/reveal.ts';
 </script>
 
 <section class="about section-padding" id="sobre">
 	<div class="container">
 		<div class="about-grid">
 			<!-- Imagem -->
-			<div class="about-visual">
+			<div class="about-visual" use:reveal>
 				<div class="image-frame">
 					<div class="image-placeholder">
 						<img
@@ -42,7 +43,7 @@
 
 			<!-- Conteúdo -->
 
-			<div class="about-content">
+			<div class="about-content" use:reveal>
 				<span class="section-label">SOBRE MIM</span>
 
 				<h2>
@@ -70,15 +71,19 @@
 				</p>
 
 				<div class="formation-list">
-					<div class="formation-item">
-						<span class="formation-number">01</span>
-						<div>
-							<strong>Psicanálise Integrativa</strong>
-							<span>SBPE · 2014</span>
-						</div>
+					<div class="formation-list">
+						{#each [{ number: '01', title: 'Psicanálise Integrativa', description: 'SBPE · 2014' }, { number: '02', title: 'Terapia Integrativa Complementar', description: 'UniCesumar · Formação superior' }, { number: '03', title: 'Terapia Sistêmica', description: 'Faculdade Batista · Pós-graduação' }] as formation, i}
+							<div class="formation-item" use:reveal={{ delay: i * 180 }}>
+								<span class="formation-number">{formation.number}</span>
+								<div>
+									<strong>{formation.title}</strong>
+									<span>{formation.description}</span>
+								</div>
+							</div>
+						{/each}
 					</div>
 
-					<div class="formation-item">
+					<div class="formation-item" use:reveal>
 						<span class="formation-number">02</span>
 						<div>
 							<strong>Terapia Integrativa Complementar</strong>
@@ -86,7 +91,7 @@
 						</div>
 					</div>
 
-					<div class="formation-item">
+					<div class="formation-item" use:reveal>
 						<span class="formation-number">03</span>
 						<div>
 							<strong>Terapia Sistêmica</strong>
@@ -103,7 +108,7 @@
 		</div>
 
 		<!-- Frase de destaque -->
-		<div class="about-quote">
+		<div class="about-quote" use:reveal={{ delay: 200 }}>
 			<span class="quote-mark">“</span>
 			<p>Toda transformação começa quando nos permitimos olhar para dentro.</p>
 			<div class="quote-decoration">
@@ -221,7 +226,7 @@
 		margin-top: 25px;
 		font-size: clamp(36px, 4vw, 51px);
 		line-height: 1.25;
-		letter-spacing: -1px;
+		letter-spacing: -2.9px;
 	}
 
 	.about-content h2 span {
