@@ -12,6 +12,12 @@
 						<img
 							class="about-photo"
 							src="/images/about/georgiane-about.webp"
+							srcset="
+        /images/about/georgiane-about-480.webp 480w,
+        /images/about/georgiane-about-768.webp 768w,
+        /images/about/georgiane-about.webp 1254w
+    "
+							sizes="(max-width: 600px) 85vw, (max-width: 900px) 60vw, 40vw"
 							alt="Georgiane Ribeiro sorrindo, usando blusa rosa"
 							width="1254"
 							height="1254"

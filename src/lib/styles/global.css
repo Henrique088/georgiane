@@ -1,18 +1,19 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
 
+
 :root {
   /* Cores principais */
   --color-background: #F8F6F1;
   --color-surface: #FFFEFA;
   --color-primary: #879982;
-  --color-primary-dark: #657761;
+  --color-primary-dark: #596B55;
   --color-secondary: #C7A49A;
   --color-accent: #D9C4A9;
 
   /* Textos */
   --color-text: #403C37;
   --color-text-soft: #6D675F;
-  --color-text-light: #777169;
+  --color-text-light: #6D675F;
 
   /* Detalhes */
   --color-border: #E9E3D9;
@@ -32,6 +33,7 @@
   --transition-normal: 400ms ease;
   --transition-slow: 700ms ease;
 }
+
 
 * {
   margin: 0;

@@ -46,7 +46,13 @@
 					<img
 						class="hero-photo"
 						src="/images/hero/georgiane-hero.webp"
-						alt="Georgiane Ribeiro, profissional de Psicanálise Integrativa"
+						srcset="
+        /images/hero/georgiane-hero-480.webp 480w,
+        /images/hero/georgiane-hero-768.webp 768w,
+        /images/hero/georgiane-hero.webp 1158w
+    "
+						sizes="(max-width: 600px) 75vw, (max-width: 900px) 412px, 32vw"
+						alt="Georgiane Ribeiro, psicanalista integrativa"
 						width="1158"
 						height="1359"
 						fetchpriority="high"
@@ -229,6 +235,7 @@
 	}
 
 	.hero-photo {
+		display: block;
 		width: 100%;
 		height: 100%;
 		object-fit: cover;
@@ -343,23 +350,6 @@
 			transform: scaleY(1);
 			opacity: 1;
 		}
-	}
-
-	.butterfly {
-		position: absolute;
-		z-index: 3;
-		animation: float 5s ease-in-out infinite;
-	}
-
-	.butterfly-one {
-		top: 13%;
-		left: 5%;
-	}
-
-	.butterfly-two {
-		bottom: 18%;
-		right: 3%;
-		animation-delay: -2s;
 	}
 
 	@media (max-width: 900px) {
