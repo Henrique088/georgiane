@@ -18,7 +18,7 @@
 <header class="navbar">
 	<div class="navbar-container">
 		<Brand onNavigate={closeMenu} />
-		<nav class:open={menuOpen} aria-label="Navegação principal">
+		<nav id="primary-navigation" class:open={menuOpen} aria-label="Navegação principal">
 			{#each links as link}
 				<a href={link.href} onclick={closeMenu}>{link.label}</a>
 			{/each}
@@ -34,6 +34,7 @@
 			class:active={menuOpen}
 			aria-label={menuOpen ? 'Fechar menu' : 'Abrir menu'}
 			aria-expanded={menuOpen}
+			aria-controls="primary-navigation"
 			onclick={() => (menuOpen = !menuOpen)}
 		>
 			<span></span>

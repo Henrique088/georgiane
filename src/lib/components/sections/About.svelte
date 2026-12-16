@@ -11,8 +11,12 @@
 					<div class="image-placeholder">
 						<img
 							class="about-photo"
-							src="/images/about/georgiane-about.jpg"
+							src="/images/about/georgiane-about.webp"
 							alt="Georgiane Ribeiro sorrindo, usando blusa rosa"
+							width="1254"
+							height="1254"
+							loading="lazy"
+							decoding="async"
 						/>
 					</div>
 				</div>
@@ -147,7 +151,7 @@
 		gap: 8px;
 		color: rgba(255, 255, 255, 0.85);
 	}
-	
+
 	.about-photo {
 		width: 100%;
 		height: 100%;

@@ -10,4 +10,8 @@
 	<link rel="icon" href={favicon} />
 </svelte:head>
 
+<a class="skip-link" href="#conteudo">
+	Pular para o conteúdo
+</a>
+
 {@render children()}

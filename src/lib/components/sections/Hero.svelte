@@ -45,8 +45,13 @@
 				<div class="image-placeholder">
 					<img
 						class="hero-photo"
-						src="/images/hero/georgiane-hero.jpg"
+						src="/images/hero/georgiane-hero.webp"
 						alt="Georgiane Ribeiro, profissional de Psicanálise Integrativa"
+						width="1158"
+						height="1359"
+						fetchpriority="high"
+						loading="eager"
+						decoding="async"
 					/>
 				</div>
 			</div>
@@ -221,17 +226,6 @@
 		align-items: center;
 		gap: 8px;
 		color: rgba(255, 255, 255, 0.8);
-	}
-
-	.image-placeholder span:first-child {
-		font-size: 11px;
-		letter-spacing: 3px;
-	}
-
-	.image-placeholder span:last-child {
-		font-family: var(--font-heading);
-		font-style: italic;
-		font-size: 15px;
 	}
 
 	.hero-photo {

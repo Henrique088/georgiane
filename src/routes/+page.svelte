@@ -67,7 +67,7 @@
 
 
 <Navbar />
-<main>
+<main id="conteudo">
 	<Hero />
 	<About />
 	<Approach />
