@@ -279,7 +279,7 @@
 		font-family: var(--font-heading);
 		font-size: 20px;
 		font-style: italic;
-		color: var(--color-secondary);
+		color: var(--color-secondary-text);
 	}
 
 	.formation-item div {

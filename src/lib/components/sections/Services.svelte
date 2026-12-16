@@ -305,7 +305,7 @@
 		font-family: var(--font-heading);
 		font-size: 20px;
 		font-style: italic;
-		color: var(--color-secondary);
+		color: var(--color-secondary-text);
 	}
 
 	.modality-icon {
@@ -513,7 +513,7 @@
 		font-family: var(--font-heading);
 		font-size: 22px;
 		font-style: italic;
-		color: var(--color-secondary);
+		color: var(--color-secondary-text);
 	}
 
 	.step-content h4 {

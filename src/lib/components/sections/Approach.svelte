@@ -188,7 +188,7 @@
 		font-family: var(--font-heading);
 		font-size: 17px;
 		font-style: italic;
-		color: var(--color-secondary);
+		color: var(--color-secondary-text);
 	}
 
 	.practice-icon {
@@ -303,7 +303,7 @@
 		font-family: var(--font-heading);
 		font-size: 40px;
 		font-style: italic;
-		color: var(--color-secondary);
+		color: var(--color-secondary-text);
 	}
 
 	.highlight-text {
