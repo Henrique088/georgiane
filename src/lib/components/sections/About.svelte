@@ -1,6 +1,7 @@
 <script lang="ts">
 	import Butterfly from '#lib/components/ui/Butterfly.svelte';
 	import { reveal } from '#lib/actions/reveal.ts';
+	import TitleButterflies from '#lib/components/ui/TitleButterflies.svelte';
 </script>
 
 <section class="about section-padding" id="sobre">
@@ -46,10 +47,14 @@
 			<div class="about-content" use:reveal>
 				<span class="section-label">SOBRE MIM</span>
 
-				<h2>
-					Uma trajetória dedicada ao
-					<span>cuidado e à transformação.</span>
-				</h2>
+				<div class="about-title-animation">
+					<TitleButterflies />
+
+					<h2>
+						Uma trajetória dedicada ao
+						<span>cuidado e à transformação.</span>
+					</h2>
+				</div>
 
 				<div class="about-divider"></div>
 
@@ -204,6 +209,16 @@
 		font-size: 9px;
 		letter-spacing: 2px;
 		color: var(--color-primary-dark);
+	}
+
+	.about-title-animation {
+		position: relative;
+		isolation: isolate;
+	}
+
+	.about-title-animation h2 {
+		position: relative;
+		z-index: 1;
 	}
 
 	.visual-number {

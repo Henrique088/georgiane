@@ -1,6 +1,7 @@
 <script lang="ts">
 	import Butterfly from '#lib/components/ui/Butterfly.svelte';
 	import { reveal } from '#lib/actions/reveal.ts';
+	import TitleButterflies from '#lib/components/ui/TitleButterflies.svelte';
 
 
 	const modalities = [
@@ -47,10 +48,14 @@
 		<div class="services-header" use:reveal>
 			<span class="section-label">ATENDIMENTOS</span>
 
-			<h2>
-				Um espaço para você,
-				<span>onde estiver.</span>
-			</h2>
+			<div class="services-title-animation">
+				<TitleButterflies />
+
+				<h2>
+					Um espaço para você,
+					<span>onde estiver.</span>
+				</h2>
+			</div>
 
 			<p>
 				O cuidado pode começar de diferentes maneiras. Escolha a modalidade que melhor se adapta ao
@@ -262,6 +267,16 @@
 		display: block;
 		color: var(--color-primary-dark);
 		font-style: italic;
+	}
+
+	.services-title-animation {
+		position: relative;
+		isolation: isolate;
+	}
+
+	.services-title-animation h2 {
+		position: relative;
+		z-index: 1;
 	}
 
 	.services-header p {

@@ -1,6 +1,7 @@
 <script lang="ts">
 	import Butterfly from '#lib/components/ui/Butterfly.svelte';
 	import { reveal } from '#lib/actions/reveal.ts';
+	import TitleButterflies from '#lib/components/ui/TitleButterflies.svelte';
 </script>
 
 <section class="hero" id="inicio">
@@ -11,10 +12,14 @@
 				UM ESPAÇO DE ACOLHIMENTO E TRANSFORMAÇÃO
 			</span>
 
-			<h1>
-				Permita-se florescer
-				<span>em sua própria essência.</span>
-			</h1>
+			<div class="hero-title-animation">
+				<TitleButterflies />
+
+				<h1>
+					Permita-se florescer
+					<span>em sua própria essência.</span>
+				</h1>
+			</div>
 
 			<p class="hero-description">
 				Um convite ao autoconhecimento, ao acolhimento das suas emoções e à descoberta de novos
@@ -39,7 +44,7 @@
 			</div>
 		</div>
 
-		<div class="hero-visual" use:reveal={{ threshold:0, delay: 200 }}>
+		<div class="hero-visual" use:reveal={{ threshold: 0, delay: 200 }}>
 			<div class="visual-background"></div>
 
 			<div class="visual-image">
@@ -137,6 +142,16 @@
 		display: block;
 		color: var(--color-primary-dark);
 		font-style: italic;
+	}
+
+	.hero-title-animation {
+		position: relative;
+		isolation: isolate;
+	}
+
+	.hero-title-animation h1 {
+		position: relative;
+		z-index: 1;
 	}
 
 	.hero-description {

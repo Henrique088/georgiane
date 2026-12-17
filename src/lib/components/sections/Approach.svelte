@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { reveal } from '#lib/actions/reveal.ts';
+	import TitleButterflies from '#lib/components/ui/TitleButterflies.svelte';
 
 	const practices = [
 		{
@@ -40,10 +41,14 @@
 			<div class="approach-intro" use:reveal>
 				<span class="section-label">MINHA ABORDAGEM</span>
 
-				<h2>
-					Cada história é única.
-					<span>Cada cuidado também.</span>
-				</h2>
+				<div class="approach-title-animation">
+					<TitleButterflies />
+
+					<h2>
+						Cada história é única.
+						<span>Cada cuidado também.</span>
+					</h2>
+				</div>
 			</div>
 
 			<p class="approach-description" use:reveal>
@@ -138,6 +143,16 @@
 		display: block;
 		color: var(--color-primary-dark);
 		font-style: italic;
+	}
+
+	.approach-title-animation {
+		position: relative;
+		isolation: isolate;
+	}
+
+	.approach-title-animation h2 {
+		position: relative;
+		z-index: 1;
 	}
 
 	.approach-description {

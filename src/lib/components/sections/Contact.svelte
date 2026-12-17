@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { reveal } from '#lib/actions/reveal.ts';
+	import TitleButterflies from '#lib/components/ui/TitleButterflies.svelte';
 
 	// Preencher posteriormente com DDI + DDD + número, somente dígitos.
 	// Exemplo de formato: 5531999999999
@@ -16,10 +17,14 @@
 		<div class="contact-heading" use:reveal>
 			<span class="section-label">VAMOS CONVERSAR</span>
 
-			<h2>
-				O primeiro passo pode ser
-				<span>uma conversa.</span>
-			</h2>
+			<div class="contact-title-animation">
+				<TitleButterflies />
+
+				<h2>
+					O primeiro passo pode ser
+					<span>uma conversa.</span>
+				</h2>
+			</div>
 
 			<p>
 				Se você sente que é o momento de olhar para si com mais atenção, estou aqui para acolher sua
@@ -177,6 +182,16 @@
 		background: #eef0e9;
 		border-radius: 4px;
 		overflow: hidden;
+	}
+
+	.contact-title-animation {
+		position: relative;
+		isolation: isolate;
+	}
+
+	.contact-title-animation h2 {
+		position: relative;
+		z-index: 1;
 	}
 
 	.butterfly-decoration {

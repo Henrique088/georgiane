@@ -1,7 +1,7 @@
-
 <script lang="ts">
 	import { reveal } from '#lib/actions/reveal.ts';
 	import Butterfly from '#lib/components/ui/Butterfly.svelte';
+	import TitleButterflies from '#lib/components/ui/TitleButterflies.svelte';
 
 	let activeQuestion = $state<number | null>(null);
 
@@ -51,15 +51,16 @@
 				Dúvidas frequentes
 			</span>
 
-			<h2>
-				Algumas respostas para
-				<span>suas dúvidas</span>
-			</h2>
+			<div class="faq-title-animation">
+				<TitleButterflies />
 
-			<p>
-				Conheça um pouco mais sobre os atendimentos e como funciona o
-				acompanhamento.
-			</p>
+				<h2>
+					Algumas respostas para
+					<span>suas dúvidas</span>
+				</h2>
+			</div>
+
+			<p>Conheça um pouco mais sobre os atendimentos e como funciona o acompanhamento.</p>
 
 			<div class="faq-decoration" aria-hidden="true">
 				<Butterfly />
@@ -162,6 +163,15 @@
 		display: block;
 		color: var(--color-primary-dark);
 		font-style: italic;
+	}
+	.faq-title-animation {
+		position: relative;
+		isolation: isolate;
+	}
+
+	.faq-title-animation h2 {
+		position: relative;
+		z-index: 1;
 	}
 
 	.faq-header > p {

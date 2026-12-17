@@ -7,6 +7,7 @@
 	import Contact from '#lib/components/sections/Contact.svelte';
 	import Footer from '#lib/components/layout/Footer.svelte';
     import FAQ from '#lib/components/sections/FAQ.svelte';
+    import SectionOrnament from '#lib/components/ui/SectionOrnament.svelte';
 </script>
 
 
@@ -71,6 +72,7 @@
 <main id="conteudo">
 	<Hero />
 	<About />
+    <SectionOrnament />
 	<Approach />
 	<Services />
     <FAQ />
