@@ -77,7 +77,7 @@
 
 				<div class="formation-list">
 					<div class="formation-list">
-						{#each [{ number: '01', title: 'Psicanálise Integrativa', description: 'SBPE · 2014' }, { number: '02', title: 'Terapia Integrativa Complementar', description: 'UniCesumar · Formação superior' }, { number: '03', title: 'Terapia Sistêmica', description: 'Faculdade Batista · Pós-graduação' }] as formation, i}
+						{#each [{ number: '01', title: 'Psicanálise Integrativa', description: 'SBPE' }, { number: '02', title: 'Terapia Integrativa Complementar', description: 'UniCesumar · Formação superior' }, { number: '03', title: 'Terapia Sistêmica', description: 'Faculdade Batista · Pós-graduação' }] as formation, i}
 							<div class="formation-item" use:reveal={{ delay: i * 180 }}>
 								<span class="formation-number">{formation.number}</span>
 								<div>

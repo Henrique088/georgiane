@@ -23,9 +23,27 @@
 		{ height: 76, left: '91%', rotation: -7, delay: '-1.1s', duration: '4.5s' },
 		{ height: 100, left: '96%', rotation: 6, delay: '-2.6s', duration: '5.6s' }
 	];
+
+	const particles = Array.from({ length: 100 }, (_, i) => ({
+		left: `${(i * 37 + 13) % 100}%`,
+		size: 2 + (i % 3),
+		delay: `${-(i % 8) * 0.8}s`,
+		duration: `${5 + (i % 5) * 1.2}s`,
+		drift: `${(i % 2 === 0 ? 1 : -1) * (12 + (i % 4) * 7)}px`
+	}));
 </script>
 
 <div class="footer-grass" aria-hidden="true">
+	{#each particles as particle, i}
+		<span
+			class="particle"
+			style:--left={particle.left}
+			style:--size="{particle.size}px"
+			style:--delay={particle.delay}
+			style:--duration={particle.duration}
+			style:--drift={particle.drift}
+		></span>
+	{/each}
 	{#each grasses as grass, i}
 		<div
 			class="grass"
@@ -52,6 +70,46 @@
 		height: 125px;
 		overflow: hidden;
 		pointer-events: none;
+	}
+
+	.particle {
+		position: absolute;
+		bottom: 8px;
+		left: var(--left);
+		width: var(--size);
+		height: var(--size);
+		border-radius: 50%;
+		background: #d9c4a9;
+		opacity: 0;
+		pointer-events: none;
+		animation: particle-float var(--duration) ease-in-out var(--delay) infinite;
+	}
+
+	@keyframes particle-float {
+		0% {
+			opacity: 0;
+			transform: translate(0, 0) scale(0.5);
+		}
+
+		20% {
+			opacity: 0.65;
+		}
+
+		70% {
+			opacity: 0.4;
+		}
+
+		100% {
+			opacity: 0;
+			transform: translate(var(--drift), -105px) scale(0.8);
+		}
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.particle {
+			animation: none;
+			display: none;
+		}
 	}
 
 	.grass {
