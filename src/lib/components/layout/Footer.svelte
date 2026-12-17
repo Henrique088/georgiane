@@ -1,6 +1,7 @@
 <script lang="ts">
 	import Brand from '#lib/components/ui/Brand.svelte';
 	import { reveal } from '#lib/actions/reveal.ts';
+	import FooterGrass from '#lib/components/ui/FooterGrass.svelte';
 
 	const currentYear = new Date().getFullYear();
 
@@ -14,6 +15,7 @@
 </script>
 
 <footer class="footer" use:reveal>
+	<FooterGrass />
 	<div class="container">
 		<div class="footer-main">
 			<div class="footer-brand">
@@ -56,6 +58,8 @@
 
 <style>
 	.footer {
+		position: relative;
+		overflow: hidden;
 		padding: 75px 0 25px;
 		background: #403f38;
 		color: #f8f6f1;
