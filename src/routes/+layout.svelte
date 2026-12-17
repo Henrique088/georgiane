@@ -1,5 +1,6 @@
 <script lang="ts">
 	import favicon from '#lib/assets/favicon.svg';
+	import CursorButterfly from '#lib/components/ui/CursorButterfly.svelte';
 	import type { LayoutProps } from './$types';
 	import '../lib/styles/global.css';
 
@@ -15,3 +16,4 @@
 </a>
 
 {@render children()}
+<CursorButterfly />
