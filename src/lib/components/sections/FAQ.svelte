@@ -29,7 +29,7 @@
 		{
 			question: 'Onde acontece o atendimento presencial?',
 			answer:
-				'O atendimento presencial acontece na Rua Senhor dos Passos, 278, no Centro de Sete Lagoas/MG.'
+				'O atendimento presencial acontece na Rua Dr. Pedro Luíz, 210. SL 601. Centro de Sete Lagoas/MG.'
 		},
 		{
 			question: 'Quais práticas podem ser utilizadas durante o acompanhamento?',

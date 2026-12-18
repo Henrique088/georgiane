@@ -9,7 +9,7 @@
 	const whatsappUrl = whatsappNumber ? `https://wa.me/${whatsappNumber}` : '';
 
 	const mapsUrl =
-		'https://www.google.com/maps/search/?api=1&query=Rua%20Senhor%20dos%20Passos%2C%20278%2C%20Centro%2C%20Sete%20Lagoas%2C%20MG';
+		'https://maps.app.goo.gl/RJGN3ycZVGhA1LE46';
 </script>
 
 <section class="contact section-padding" id="contato">
@@ -81,7 +81,7 @@
 					<div>
 						<span class="information-label">ATENDIMENTO PRESENCIAL</span>
 						<strong>Sete Lagoas — MG</strong>
-						<p>Rua Senhor dos Passos, 278, Centro.</p>
+						<p>Rua Dr. Pedro Luíz, 210. SL 601. Centro de Sete Lagoas/MG.</p>
 						<a href={mapsUrl} target="_blank" rel="noopener noreferrer">
 							Ver localização <span>↗</span>
 						</a>
